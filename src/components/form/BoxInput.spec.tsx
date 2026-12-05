@@ -64,4 +64,26 @@ describe('BoxInput', () => {
 
     expect(onChangeText).not.toHaveBeenCalled();
   });
+
+  it('turns off autocorrect and spell check on a password input', () => {
+    const {getByTestId} = render(
+      <BoxInput
+        type="password"
+        testID="password-input"
+        autoCorrect
+        spellCheck
+      />,
+    );
+
+    expect(getByTestId('password-input').props).toMatchObject({
+      autoCorrect: false,
+      spellCheck: false,
+    });
+  });
+
+  it('keeps autocorrect on a regular input', () => {
+    const {getByTestId} = render(<BoxInput testID="input" autoCorrect />);
+
+    expect(getByTestId('input').props.autoCorrect).toBe(true);
+  });
 });
