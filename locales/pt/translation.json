@@ -248,6 +248,7 @@
   "Because you are sending the maximum amount contained in this wallet, the {{chain}} miner fee ({{fee}} {{coin}}) will be deducted from the total.": "Como você está enviando o valor máximo desta carteira, a taxa de mineração da {{chain}} ({{fee}} {{coin}}) será deduzida do total.",
   "Because you are speeding up this transaction, the Bitcoin miner fee () will be deducted from the total.": "Uma vez que está a acelerar esta transação, a taxa de mineração do Bitcoin ({{speedupFee}} {{currencyAbbreviation}}) será deduzida do total.",
   "Because your encrypted password is not stored by BitPay, there is no way to reset it.": "Como sua senha de criptografia não é armazenada pela BitPay, não há como redefini-la.",
+  "Before deleting this key from your phone, make sure you can open your backup and have any required recovery phrase password.": "Antes de remover esta chave do seu celular, verifique se você consegue abrir o backup e se tem a senha da frase de recuperação, caso ela seja necessária.",
   "Below Minimum Amount": "Abaixo do montante mínimo",
   "Below are the available coins/tokens that you can sell from. If you are not able to see some of your wallets, remember that your key must be backed up and have funds not locked due to pending transactions.": "Abaixo estão as moedas e os tokens disponíveis para venda. Se alguma carteira não aparecer, lembre-se de que a chave precisa ter backup e fundos que não estejam bloqueados por transações pendentes.",
   "Beta": "Beta",

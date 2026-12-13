@@ -247,6 +247,7 @@
   "Because you are sending the maximum amount contained in this wallet, the {{chain}} miner fee ({{fee}} {{coin}}) will be deducted from the total.": "Omdat u het maximale bedrag in deze wallet verstuurt, worden de {{chain}}-mijnkosten ({{fee}} {{coin}}) van het totaal afgetrokken.",
   "Because you are speeding up this transaction, the Bitcoin miner fee () will be deducted from the total.": "Omdat u deze transactie versnelt, wordt de Bitcoin-mijnkosten ({{speedupFee}} {{currencyAbbreviation}}) van het totaal afgetrokken.",
   "Because your encrypted password is not stored by BitPay, there is no way to reset it.": "Omdat uw versleutelde wachtwoord niet wordt opgeslagen door BitPay, is er geen manier om het opnieuw in te stellen.",
+  "Before deleting this key from your phone, make sure you can open your backup and have any required recovery phrase password.": "Controleer voordat u deze sleutel van uw telefoon verwijdert of u uw back-up kunt openen en het wachtwoord van de herstelzin hebt als dat nodig is.",
   "Below Minimum Amount": "Onder minimumbedrag",
   "Below are the available coins/tokens that you can sell from. If you are not able to see some of your wallets, remember that your key must be backed up and have funds not locked due to pending transactions.": "Hieronder ziet u de cryptovaluta en tokens die u kunt verkopen. Als sommige van uw wallets niet worden weergegeven, houd er dan rekening mee dat uw sleutel een back-up moet hebben en dat het saldo niet vergrendeld mag zijn door openstaande transacties.",
   "Beta": "Bèta",

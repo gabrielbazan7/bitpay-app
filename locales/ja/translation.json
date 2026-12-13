@@ -245,6 +245,7 @@
   "Because you are sending the maximum amount contained in this wallet, the {{chain}} miner fee ({{fee}} {{coin}}) will be deducted from the total.": "このウォレットにある最大額を送付するため、合計額から{{chain}}のマイナー手数料（{{fee}} {{coin}}）が差し引かれます。",
   "Because you are speeding up this transaction, the Bitcoin miner fee () will be deducted from the total.": "お客様がこの取引をスピードアップしたので、合計額からビットコインマイナー手数料（{{speedupFee}}{{currencyAbbreviation}}）が差し引かれます。",
   "Because your encrypted password is not stored by BitPay, there is no way to reset it.": "暗号化パスワードはBitPayに保存されていないため、リセットする方法はありません。",
+  "Before deleting this key from your phone, make sure you can open your backup and have any required recovery phrase password.": "このスマートフォンからこの鍵を削除する前に、バックアップを開けることと、リカバリーフレーズのパスワードが必要な場合はそのパスワードが手元にあることを確認してください。",
   "Below Minimum Amount": "最低額未満",
   "Below are the available coins/tokens that you can sell from. If you are not able to see some of your wallets, remember that your key must be backed up and have funds not locked due to pending transactions.": "以下は売却可能なコイン／トークンです。一部のウォレットが表示されない場合は、鍵のバックアップが完了しており、保留中の取引で資金がロックされていないことをご確認ください。",
   "Beta": "ベータ",

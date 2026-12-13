@@ -245,6 +245,7 @@
   "Because you are sending the maximum amount contained in this wallet, the {{chain}} miner fee ({{fee}} {{coin}}) will be deducted from the total.": "由于您正在发送此钱包中的最大金额，将从总额中扣除 {{chain}} 矿工费（{{fee}} {{coin}}）。",
   "Because you are speeding up this transaction, the Bitcoin miner fee () will be deducted from the total.": "由于您正在加速此交易，将从总额中扣除比特币矿工费 ({{speedupFee}} {{currencyAbbreviation}})。",
   "Because your encrypted password is not stored by BitPay, there is no way to reset it.": "由于 BitPay 不存储加密密码，无法将其重置。",
+  "Before deleting this key from your phone, make sure you can open your backup and have any required recovery phrase password.": "从手机中删除此密钥前，请确认您可以打开备份。如果恢复短语需要密码，请确保您知道该密码。",
   "Below Minimum Amount": "低于最低金额",
   "Below are the available coins/tokens that you can sell from. If you are not able to see some of your wallets, remember that your key must be backed up and have funds not locked due to pending transactions.": "以下是可供出售的币种/代币。如果部分钱包未显示，请注意您的密钥必须已备份，且资金未因待处理交易而被锁定。",
   "Beta": "测试版",

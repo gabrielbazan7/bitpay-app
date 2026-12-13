@@ -248,6 +248,7 @@
   "Because you are sending the maximum amount contained in this wallet, the {{chain}} miner fee ({{fee}} {{coin}}) will be deducted from the total.": "Поскольку вы отправляете максимальную сумму из этого кошелька, комиссия майнера {{chain}} ({{fee}} {{coin}}) будет вычтена из общей суммы.",
   "Because you are speeding up this transaction, the Bitcoin miner fee () will be deducted from the total.": "Поскольку вы ускорили данную транзакцию, комиссия майнера Bitcoin в размере ({{speedupFee}} {{currencyAbbreviation}}) будет вычтена из общей суммы.",
   "Because your encrypted password is not stored by BitPay, there is no way to reset it.": "Поскольку ваш пароль шифрования не хранится в BitPay, восстановить его невозможно.",
+  "Before deleting this key from your phone, make sure you can open your backup and have any required recovery phrase password.": "Прежде чем удалить этот ключ с телефона, убедитесь, что вы можете открыть резервную копию и у вас есть пароль фразы восстановления, если он требуется.",
   "Below Minimum Amount": "Ниже минимальной суммы",
   "Below are the available coins/tokens that you can sell from. If you are not able to see some of your wallets, remember that your key must be backed up and have funds not locked due to pending transactions.": "Ниже показаны монеты и токены, доступные для продажи. Если какие-то кошельки не отображаются, помните, что для ключа должна быть создана резервная копия, а средства не должны быть заблокированы ожидающими транзакциями.",
   "Beta": "Бета",

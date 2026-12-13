@@ -247,6 +247,7 @@
   "Because you are sending the maximum amount contained in this wallet, the {{chain}} miner fee ({{fee}} {{coin}}) will be deducted from the total.": "Because you are sending the maximum amount contained in this wallet, the {{chain}} miner fee ({{fee}} {{coin}}) will be deducted from the total.",
   "Because you are speeding up this transaction, the Bitcoin miner fee () will be deducted from the total.": "Because you are speeding up this transaction, the Bitcoin miner fee ({{speedupFee}} {{currencyAbbreviation}}) will be deducted from the total.",
   "Because your encrypted password is not stored by BitPay, there is no way to reset it.": "Because your encrypted password is not stored by BitPay, there is no way to reset it.",
+  "Before deleting this key from your phone, make sure you can open your backup and have any required recovery phrase password.": "Before deleting this key from your phone, make sure you can open your backup and have any required recovery phrase password.",
   "Below Minimum Amount": "Below Minimum Amount",
   "Below are the available coins/tokens that you can sell from. If you are not able to see some of your wallets, remember that your key must be backed up and have funds not locked due to pending transactions.": "Below are the available coins/tokens that you can sell from. If you are not able to see some of your wallets, remember that your key must be backed up and have funds not locked due to pending transactions.",
   "Beta": "Beta",
